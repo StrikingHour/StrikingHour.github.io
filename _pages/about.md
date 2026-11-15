@@ -17,6 +17,7 @@ Department of Computer & Information Science<br>
 ## Recent News
 - **[Aug'26]** Started teaching as a TA at Temple University. <br>
 - **[Aug'26]** Started Ph.D. at Temple University. <br>
+- **[Jun'26]** Left my position as a Lecturer at Dhaka International University to pursue my Ph.D. at Temple University. <br>
 - **[Aug'25]** Started working as a Lecturer in the Department of Computer Science & Engineering at Dhaka Internationl University. <br>
 - **[Aug'25]** Our work on quantum-assisted secure audio communication was accepted in *Engineering Science and Technology, an International Journal*. <br>
 - **[Jun'25]**  Graduated from RUET as the first class ninth with honors!. <br>
